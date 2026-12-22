@@ -45,6 +45,8 @@ ds <- ds %>%
 dealers <- ds %>%
   distinct(state, latitude, longitude) %>%
   collect() %>%
+  # Sort first so the same locations get the same IDs on every rebuild
+  arrange(state, latitude, longitude) %>%
   mutate(dealer_id_clean = row_number())
 
 # Finalize the data
@@ -72,6 +74,10 @@ ds <- ds %>%
     state,
     latitude,
     longitude,
+    # Number of states the seller lists in. National sellers (Tesla, CarMax,
+    # Carvana) have one address for all their listings, so geographic
+    # metrics keep only dealer_n_states == 1
+    dealer_n_states,
     tesla,
     age_years,
     mpg,
@@ -104,6 +110,11 @@ cpi <- cpi %>%
   rename(
     listing_year = year,
     cpi_listing = cpi
+  ) %>%
+  # Arrow joins need matching key types; listing_year is int32 in the database
+  mutate(
+    listing_year = as.integer(listing_year),
+    month = as.integer(month)
   ) %>%
   select(-date)
 

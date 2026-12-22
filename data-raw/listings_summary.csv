@@ -1,56 +1,64 @@
 inventory_type,powertrain,vehicle_type,n
-new,Battery Electric (BEV),CUV,1251117
-new,Battery Electric (BEV),Car,353771
-new,Battery Electric (BEV),Minivan,7080
-new,Battery Electric (BEV),Pickup,116308
-new,Battery Electric (BEV),SUV,41337
-new,Flex Fuel (E85),CUV,538634
-new,Flex Fuel (E85),Car,70128
-new,Flex Fuel (E85),Minivan,61750
-new,Flex Fuel (E85),Pickup,1100139
-new,Flex Fuel (E85),SUV,135183
-new,Fuel Cell,CUV,319
-new,Fuel Cell,Car,1696
-new,Gasoline,CUV,30376331
-new,Gasoline,Car,15547728
-new,Gasoline,Minivan,1049050
-new,Gasoline,Pickup,13141856
-new,Gasoline,SUV,8063573
-new,Hybrid Electric (HEV),CUV,1229981
-new,Hybrid Electric (HEV),Car,1001847
-new,Hybrid Electric (HEV),Minivan,462302
-new,Hybrid Electric (HEV),Pickup,45967
-new,Hybrid Electric (HEV),SUV,107338
-new,Plug-In Hybrid Electric (PHEV),CUV,70657
-new,Plug-In Hybrid Electric (PHEV),Car,119909
-used,Battery Electric (BEV),CUV,458153
-used,Battery Electric (BEV),Car,658343
-used,Battery Electric (BEV),Minivan,2191
-used,Battery Electric (BEV),Pickup,25024
-used,Battery Electric (BEV),SUV,8569
-used,Diesel,CUV,89344
-used,Diesel,Car,252636
-used,Diesel,Minivan,523
-used,Diesel,Pickup,2452768
-used,Diesel,SUV,86542
-used,Flex Fuel (E85),CUV,1516495
-used,Flex Fuel (E85),Car,1488824
-used,Flex Fuel (E85),Minivan,809125
-used,Flex Fuel (E85),Pickup,3296743
-used,Flex Fuel (E85),SUV,1863025
-used,Fuel Cell,CUV,393
-used,Fuel Cell,Car,4681
-used,Gasoline,CUV,28635223
-used,Gasoline,Car,27986167
-used,Gasoline,Minivan,1818803
-used,Gasoline,Pickup,11199384
-used,Gasoline,SUV,9557299
-used,Hybrid Electric (HEV),CUV,461398
-used,Hybrid Electric (HEV),Car,1267905
-used,Hybrid Electric (HEV),Minivan,205209
-used,Hybrid Electric (HEV),Pickup,108066
-used,Hybrid Electric (HEV),SUV,65904
-used,Plug-In Hybrid Electric (PHEV),CUV,90913
-used,Plug-In Hybrid Electric (PHEV),Car,201103
-used,Plug-In Hybrid Electric (PHEV),Minivan,953
-used,Plug-In Hybrid Electric (PHEV),SUV,46958
+new,Battery Electric (BEV),CUV,1252456
+new,Battery Electric (BEV),Car,353189
+new,Battery Electric (BEV),Minivan,7150
+new,Battery Electric (BEV),Pickup,117619
+new,Battery Electric (BEV),SUV,46128
+new,Diesel,CUV,14153
+new,Diesel,Car,4786
+new,Diesel,Minivan,24
+new,Diesel,Pickup,2740276
+new,Diesel,SUV,106735
+new,Flex Fuel (E85),CUV,532141
+new,Flex Fuel (E85),Car,83497
+new,Flex Fuel (E85),Minivan,62228
+new,Flex Fuel (E85),Pickup,1552976
+new,Flex Fuel (E85),SUV,405979
+new,Fuel Cell,CUV,1327
+new,Fuel Cell,Car,5983
+new,Gasoline,CUV,30629755
+new,Gasoline,Car,14828268
+new,Gasoline,Minivan,1023283
+new,Gasoline,Pickup,12466536
+new,Gasoline,SUV,7583573
+new,Hybrid Electric (HEV),CUV,3365110
+new,Hybrid Electric (HEV),Car,1941418
+new,Hybrid Electric (HEV),Minivan,464897
+new,Hybrid Electric (HEV),Pickup,587697
+new,Hybrid Electric (HEV),SUV,395504
+new,Plug-In Hybrid Electric (PHEV),CUV,728144
+new,Plug-In Hybrid Electric (PHEV),Car,274214
+new,Plug-In Hybrid Electric (PHEV),Minivan,57606
+new,Plug-In Hybrid Electric (PHEV),SUV,246558
+used,Battery Electric (BEV),CUV,458257
+used,Battery Electric (BEV),Car,652817
+used,Battery Electric (BEV),Minivan,2218
+used,Battery Electric (BEV),Pickup,25251
+used,Battery Electric (BEV),SUV,8513
+used,Diesel,CUV,88266
+used,Diesel,Car,249080
+used,Diesel,Minivan,168
+used,Diesel,Pickup,2457264
+used,Diesel,SUV,87697
+used,Flex Fuel (E85),CUV,1537035
+used,Flex Fuel (E85),Car,1653691
+used,Flex Fuel (E85),Minivan,806732
+used,Flex Fuel (E85),Pickup,4605949
+used,Flex Fuel (E85),SUV,2556940
+used,Fuel Cell,CUV,826
+used,Fuel Cell,Car,9055
+used,Gasoline,CUV,30348016
+used,Gasoline,Car,27720333
+used,Gasoline,Minivan,1827805
+used,Gasoline,Pickup,9920055
+used,Gasoline,SUV,8707835
+used,Hybrid Electric (HEV),CUV,815286
+used,Hybrid Electric (HEV),Car,1306959
+used,Hybrid Electric (HEV),Minivan,151406
+used,Hybrid Electric (HEV),Pickup,163554
+used,Hybrid Electric (HEV),SUV,113792
+used,Plug-In Hybrid Electric (PHEV),CUV,184022
+used,Plug-In Hybrid Electric (PHEV),Car,322268
+used,Plug-In Hybrid Electric (PHEV),Minivan,55073
+used,Plug-In Hybrid Electric (PHEV),Pickup,2
+used,Plug-In Hybrid Electric (PHEV),SUV,82882

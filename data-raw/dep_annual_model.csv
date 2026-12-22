@@ -1,429 +1,469 @@
 make,model,powertrain,vehicle_type,dep_annual
-Acura,MDX,Gasoline,CUV,0.11083870814088703
-Acura,RDX,Gasoline,CUV,0.09383736285921074
-Acura,TL,Gasoline,Car,0.07885552944213858
-Acura,TLX,Gasoline,Car,0.07452962011806086
-Audi,A4,Flex Fuel (E85),Car,0.07030818605721267
-Audi,A4,Gasoline,Car,0.0965096831807325
-Audi,A5,Flex Fuel (E85),Car,0.053520904250217716
-Audi,A5 Cabriolet,Flex Fuel (E85),Car,0.07388718949143269
-Audi,A5 Coupe,Flex Fuel (E85),Car,0.07335038870335198
-Audi,Allroad,Flex Fuel (E85),Car,0.0877389067189257
-Audi,Q3,Gasoline,CUV,0.08738456382020521
-Audi,Q4 e-tron,Battery Electric (BEV),CUV,0.11436634502585208
-Audi,Q5,Flex Fuel (E85),CUV,0.10199573558370101
-Audi,Q5,Gasoline,CUV,0.1073648095786045
-Audi,Q5,Hybrid Electric (HEV),CUV,0.09111942110248727
-Audi,Q7,Gasoline,CUV,0.13906280987574526
-Audi,Q8 e-tron,Battery Electric (BEV),CUV,0.06854621460523347
-Audi,e-tron,Battery Electric (BEV),CUV,0.14891540059198438
-Audi,e-tron Gt,Battery Electric (BEV),Car,0.21972815902999498
-Audi,e-tron Sportback,Battery Electric (BEV),CUV,0.19882716321642713
-BMW,3 Series,Gasoline,Car,0.11535588322627721
-BMW,3 Series,Hybrid Electric (HEV),Car,0.1198873067719427
-BMW,4 Series,Gasoline,Car,0.0836069943856067
-BMW,5 Series,Gasoline,Car,0.13280544541992223
-BMW,5 Series,Hybrid Electric (HEV),Car,0.13205577314404182
-BMW,IX,Battery Electric (BEV),CUV,0.0992180221938791
-BMW,X1,Gasoline,CUV,0.10016618015585022
-BMW,X3,Gasoline,CUV,0.11637900335356977
-BMW,X3,Hybrid Electric (HEV),CUV,0.13746349880207842
-BMW,X5,Gasoline,CUV,0.12149081908744752
-BMW,X7,Gasoline,SUV,0.10826806226749508
-BMW,i3,Battery Electric (BEV),Car,0.07695580368709387
-BMW,i3,Hybrid Electric (HEV),Car,0.09164181975291652
-BMW,i4,Battery Electric (BEV),Car,0.13273616339984895
-BMW,i5,Battery Electric (BEV),Car,0.09983399217344158
-BMW,i7,Battery Electric (BEV),Car,0.10114510785132313
-Buick,Enclave,Gasoline,CUV,0.11263912716652635
-Buick,Encore,Gasoline,CUV,0.06100290530755159
-Buick,Encore Gx,Gasoline,CUV,0.05771579354085621
-Buick,Envision,Gasoline,CUV,0.09073350746221598
-Buick,Lacrosse,Flex Fuel (E85),Car,0.06343298565777766
-Buick,Lucerne,Flex Fuel (E85),Car,0.09538484619884569
-Buick,Regal,Flex Fuel (E85),Car,0.06377240813916996
-Buick,Verano,Flex Fuel (E85),Car,0.014429215322722566
-Cadillac,ATS,Flex Fuel (E85),Car,0.048539245918080454
-Cadillac,CTS Sedan,Flex Fuel (E85),Car,0.056449213688341215
-Cadillac,Escalade,Flex Fuel (E85),SUV,0.09267299681464003
-Cadillac,Escalade,Gasoline,SUV,0.07661456471143668
-Cadillac,Escalade,Hybrid Electric (HEV),SUV,0.11512470003160169
-Cadillac,Escalade ESV,Flex Fuel (E85),SUV,0.09846593653987645
-Cadillac,Escalade ESV,Gasoline,SUV,0.08206797671448496
-Cadillac,Lyriq,Battery Electric (BEV),CUV,0.1386538142417354
-Cadillac,SRX,Flex Fuel (E85),CUV,0.0732364047945313
-Cadillac,SRX,Gasoline,CUV,0.09378770483863086
-Cadillac,Xt5,Gasoline,CUV,0.09697487144941608
-Chevrolet,Avalanche,Flex Fuel (E85),Pickup,0.0798100115516841
-Chevrolet,Blazer,Gasoline,CUV,0.07655505307722232
-Chevrolet,Blazer EV,Battery Electric (BEV),CUV,0.08436422961198875
-Chevrolet,Bolt EUV,Battery Electric (BEV),CUV,0.09300716651485996
-Chevrolet,Bolt EV,Battery Electric (BEV),Car,0.10368631234062964
-Chevrolet,Camaro,Gasoline,Car,0.04414010783223965
-Chevrolet,Captiva Sport,Flex Fuel (E85),CUV,0.04660522156280922
-Chevrolet,Colorado,Gasoline,Pickup,0.0383732276200488
-Chevrolet,Corvette,Gasoline,Car,0.021838955973157437
-Chevrolet,Cruze,Gasoline,Car,0.06350478509307234
-Chevrolet,Equinox,Flex Fuel (E85),CUV,0.05428559183202053
-Chevrolet,Equinox,Gasoline,CUV,0.07691607112455756
-Chevrolet,Equinox EV,Battery Electric (BEV),CUV,0.2364936609672208
-Chevrolet,HHR,Flex Fuel (E85),Minivan,0.09429868571356581
-Chevrolet,HHR,Gasoline,Minivan,0.024674534386034286
-Chevrolet,Impala,Flex Fuel (E85),Car,0.06887471896154485
-Chevrolet,Impala,Gasoline,Car,0.04886170121531819
-Chevrolet,Impala Limited,Flex Fuel (E85),Car,0.019836279663823397
-Chevrolet,Malibu,Flex Fuel (E85),Car,0.10058245473831773
-Chevrolet,Malibu,Gasoline,Car,0.07609759680408934
-Chevrolet,Malibu,Hybrid Electric (HEV),Car,0.18358366279660843
-Chevrolet,Silverado 1500,Flex Fuel (E85),Pickup,0.042420873825058214
-Chevrolet,Silverado 1500,Gasoline,Pickup,0.05001926010024271
-Chevrolet,Silverado 1500,Hybrid Electric (HEV),Pickup,0.09965740562772785
-Chevrolet,Silverado 1500 LD,Gasoline,Pickup,0.014242427776051447
-Chevrolet,Silverado 1500 Limited,Gasoline,Pickup,0.049661655207393185
-Chevrolet,Silverado 2500hd,Flex Fuel (E85),Pickup,0.04155426716634991
-Chevrolet,Silverado 2500hd,Gasoline,Pickup,0.05239338192612675
-Chevrolet,Silverado 3500hd,Flex Fuel (E85),Pickup,0.032316441630831916
-Chevrolet,Silverado EV,Battery Electric (BEV),Pickup,0.1807691931940596
-Chevrolet,Sonic,Gasoline,Car,0.05229171965840995
-Chevrolet,Suburban,Flex Fuel (E85),SUV,0.0970928244094913
-Chevrolet,Suburban,Gasoline,SUV,0.045039739590428285
-Chevrolet,Tahoe,Flex Fuel (E85),SUV,0.09082324427359767
-Chevrolet,Tahoe,Gasoline,SUV,0.04188381615296688
-Chevrolet,Tahoe,Hybrid Electric (HEV),SUV,0.10868513444677397
-Chevrolet,Trailblazer,Gasoline,CUV,0.06190359175571103
-Chevrolet,Traverse,Gasoline,CUV,0.11987512407550105
-Chevrolet,Trax,Gasoline,CUV,0.05755811829581137
-Chevrolet,Volt,Plug-In Hybrid Electric (PHEV),Car,0.08313432287937572
-Chrysler,200,Flex Fuel (E85),Car,0.07704184411850168
-Chrysler,200,Gasoline,Car,0.014366862316756546
-Chrysler,300,Flex Fuel (E85),Car,0.03058794825148714
-Chrysler,300,Gasoline,Car,0.06819660003377304
-Chrysler,PT Cruiser,Gasoline,Minivan,0.17833148140424893
-Chrysler,Pacifica,Flex Fuel (E85),Minivan,0.12546274244438027
-Chrysler,Pacifica,Gasoline,Minivan,0.054856047184513645
-Chrysler,Pacifica Hybrid,Hybrid Electric (HEV),Minivan,0.07566745729174107
-Chrysler,Town & Country,Flex Fuel (E85),Minivan,0.09064533482900661
-Chrysler,Town & Country,Gasoline,Minivan,0.14204369250866145
-Chrysler,Voyager,Gasoline,Minivan,0.10006734487844449
-Dodge,Avenger,Flex Fuel (E85),Car,0.039586486141190425
-Dodge,Avenger,Gasoline,Car,0.04378445544561993
-Dodge,Challenger,Flex Fuel (E85),Car,0.046944453932379004
-Dodge,Challenger,Gasoline,Car,0.018160246207337805
-Dodge,Charger,Flex Fuel (E85),Car,0.06686276097255062
-Dodge,Charger,Gasoline,Car,0.059630105989978754
-Dodge,Dart,Gasoline,Car,0.03308078291263594
-Dodge,Durango,Flex Fuel (E85),SUV,0.10681442429313637
-Dodge,Durango,Gasoline,SUV,0.06646447970411262
-Dodge,Grand Caravan,Flex Fuel (E85),Minivan,0.053854275755997105
-Dodge,Grand Caravan,Gasoline,Minivan,0.1423677560602642
-Dodge,Journey,Flex Fuel (E85),CUV,0.061063395674261556
-Dodge,Journey,Gasoline,CUV,0.08327549477842966
-Dodge,RAM 1500 Pickup,Flex Fuel (E85),Pickup,0.07160129697931383
-Dodge,RAM 1500 Pickup,Gasoline,Pickup,0.1596266037062447
-Dodge,RAM 2500 Pickup,Gasoline,Pickup,0.0296543528367611
-Fiat,500e,Battery Electric (BEV),Car,0.012571190546933786
-Fiat,500l,Gasoline,Minivan,0.04281801110764172
-Ford,Bronco Sport,Gasoline,CUV,0.05667791151658963
-Ford,C-Max,Hybrid Electric (HEV),Minivan,0.05619000093734017
-Ford,Crown Victoria,Flex Fuel (E85),Car,0.10920385000361887
-Ford,Ecosport,Gasoline,CUV,0.07480440679823919
-Ford,Edge,Gasoline,CUV,0.07235647507061149
-Ford,Escape,Flex Fuel (E85),CUV,0.14426070869208407
-Ford,Escape,Gasoline,CUV,0.07753110681965958
-Ford,Escape,Hybrid Electric (HEV),CUV,0.1495663329451541
-Ford,Escape,Plug-In Hybrid Electric (PHEV),CUV,0.12687154571945103
-Ford,Expedition,Flex Fuel (E85),SUV,0.09513488047360752
-Ford,Expedition,Gasoline,SUV,0.1051283328444006
-Ford,Explorer,Flex Fuel (E85),SUV,0.09054652223881476
-Ford,Explorer,Gasoline,SUV,0.09749275242119804
-Ford,Explorer,Hybrid Electric (HEV),SUV,0.13652099148830166
-Ford,Explorer Sport Trac,Gasoline,Pickup,0.09350779581247592
-Ford,F-150,Flex Fuel (E85),Pickup,0.04860389563696854
-Ford,F-150,Gasoline,Pickup,0.06923087758926327
-Ford,F-150 Lightning,Battery Electric (BEV),Pickup,0.08508542613159087
-Ford,F-250 Super Duty,Flex Fuel (E85),Pickup,0.059954156014023874
-Ford,F-250 Super Duty,Gasoline,Pickup,0.07406448493019646
-Ford,F-350 Super Duty,Flex Fuel (E85),Pickup,0.051587828227608656
-Ford,F-350 Super Duty,Gasoline,Pickup,0.05873756979181699
-Ford,Fiesta,Gasoline,Car,0.05504329960020493
-Ford,Flex,Flex Fuel (E85),CUV,0.1348445337992592
-Ford,Focus,Battery Electric (BEV),Car,0.08429448602129952
-Ford,Focus,Flex Fuel (E85),Car,0.033013845068682324
-Ford,Focus,Gasoline,Car,0.10277253128238184
-Ford,Fusion,Flex Fuel (E85),Car,0.07699170401650657
-Ford,Fusion,Gasoline,Car,0.06466909157489364
-Ford,Fusion,Hybrid Electric (HEV),Car,0.057424954382281346
-Ford,Fusion Energi,Plug-In Hybrid Electric (PHEV),Car,0.07025225318685546
-Ford,Fusion Hybrid,Hybrid Electric (HEV),Car,0.0280020444579111
-Ford,Maverick,Gasoline,Pickup,0.07159007523510907
-Ford,Mustang,Gasoline,Car,0.038710342200844905
-Ford,Mustang Mach-E,Battery Electric (BEV),CUV,0.15335386313460486
-Ford,Ranger,Gasoline,Pickup,0.06360923688691944
-Ford,Taurus,Flex Fuel (E85),Car,0.05721967830347552
-Ford,Taurus,Gasoline,Car,0.0997785512566488
-Ford,Transit Connect,Gasoline,Minivan,0.08788228102089812
-GMC,Acadia,Gasoline,CUV,0.12012732178973407
-GMC,Canyon,Gasoline,Pickup,0.030977865090295653
-GMC,Envoy,Gasoline,SUV,0.32962229476401306
-GMC,Hummer EV,Battery Electric (BEV),Pickup,0.09244730036676241
-GMC,Hummer EV,Battery Electric (BEV),SUV,0.19217620007433756
-GMC,Sierra 1500,Flex Fuel (E85),Pickup,0.04710642690300881
-GMC,Sierra 1500,Gasoline,Pickup,0.051413104726756975
-GMC,Sierra 1500,Hybrid Electric (HEV),Pickup,0.08381017461308637
-GMC,Sierra 1500 Denali,Gasoline,Pickup,0.05072852199663447
-GMC,Sierra 2500hd,Flex Fuel (E85),Pickup,0.03697697768927366
-GMC,Sierra 2500hd,Gasoline,Pickup,0.05903779177780877
-GMC,Sierra Denali,Flex Fuel (E85),Pickup,0.06036787316650549
-GMC,Terrain,Flex Fuel (E85),CUV,0.07151800145508735
-GMC,Terrain,Gasoline,CUV,0.07978959463664792
-GMC,Yukon,Flex Fuel (E85),SUV,0.07771533555770604
-GMC,Yukon,Gasoline,SUV,0.09764393936045701
-GMC,Yukon,Hybrid Electric (HEV),SUV,0.12293536075500577
-GMC,Yukon XL,Flex Fuel (E85),SUV,0.07441755739882261
-GMC,Yukon XL,Gasoline,SUV,0.10198416240554309
-Honda,Accord,Gasoline,Car,0.06775563201276036
-Honda,Accord,Hybrid Electric (HEV),Car,0.06823131552112738
-Honda,CR-V,Gasoline,CUV,0.06476557175127151
-Honda,CR-V,Hybrid Electric (HEV),CUV,0.04725565628332584
-Honda,CR-Z,Hybrid Electric (HEV),Car,0.06529808195870568
-Honda,Civic,Gasoline,Car,0.04851405054410274
-Honda,Civic,Hybrid Electric (HEV),Car,0.06189827054348207
-Honda,Civic Hatchback,Gasoline,Car,0.01920797751494241
-Honda,Clarity,Hybrid Electric (HEV),Car,0.04550885721541531
-Honda,FIT,Gasoline,Car,0.042528479867404934
-Honda,HR-V,Gasoline,CUV,0.03630347705476977
-Honda,Insight,Hybrid Electric (HEV),Car,0.13305046085707983
-Honda,Odyssey,Gasoline,Minivan,0.10245194698464799
-Honda,Passport,Gasoline,SUV,0.06492998929095473
-Honda,Pilot,Gasoline,CUV,0.09271439719880048
-Honda,Prologue,Battery Electric (BEV),CUV,0.2957415447961026
-Honda,Ridgeline,Gasoline,Pickup,0.05788300214358999
-Hummer,H3,Gasoline,SUV,0.22121461738598625
-Hyundai,Accent,Gasoline,Car,0.04381043088164438
-Hyundai,Elantra,Gasoline,Car,0.05092300844534814
-Hyundai,Ioniq,Battery Electric (BEV),Car,0.11807315702303156
-Hyundai,Ioniq,Hybrid Electric (HEV),Car,0.05792644646152323
-Hyundai,Ioniq 5,Battery Electric (BEV),CUV,0.14421548455387323
-Hyundai,Ioniq 6,Battery Electric (BEV),Car,0.16836819781830303
-Hyundai,Kona,Gasoline,CUV,0.03225708558451057
-Hyundai,Kona EV,Battery Electric (BEV),CUV,0.13309165958531044
-Hyundai,Nexo,Fuel Cell,CUV,0.24474444558899044
-Hyundai,Palisade,Gasoline,CUV,0.06516020418020674
-Hyundai,Santa Cruz,Gasoline,Pickup,0.036627467052345763
-Hyundai,Santa Fe,Gasoline,CUV,0.07655858484282341
-Hyundai,Santa Fe,Plug-In Hybrid Electric (PHEV),CUV,0.14676446837058366
-Hyundai,Sonata,Gasoline,Car,0.07253499966047983
-Hyundai,Sonata Hybrid,Hybrid Electric (HEV),Car,0.08380190069523075
-Hyundai,Sonata Plug-In Hybrid,Plug-In Hybrid Electric (PHEV),Car,0.06586546033363572
-Hyundai,Tucson,Gasoline,CUV,0.05601429774314448
-Hyundai,Tucson,Hybrid Electric (HEV),CUV,0.019707647215500224
-Infiniti,Q50,Gasoline,Car,0.06734378740708669
-Infiniti,Q50,Hybrid Electric (HEV),Car,0.062035137090622805
-Infiniti,QX,Gasoline,SUV,0.12098389866997805
-Infiniti,Qx60,Gasoline,CUV,0.10622721863188778
-Infiniti,Qx60,Hybrid Electric (HEV),CUV,0.10785685294294944
-Infiniti,Qx80,Gasoline,SUV,0.10203991664832746
-Jaguar,I-Pace,Battery Electric (BEV),CUV,0.18996059176083657
-Jeep,ALL-New Wrangler Unlimited,Gasoline,SUV,0.03549047628726654
-Jeep,Cherokee,Flex Fuel (E85),SUV,0.14118399315915853
-Jeep,Cherokee,Gasoline,SUV,0.04702570079955026
-Jeep,Commander,Gasoline,SUV,0.11923928345222157
-Jeep,Compass,Gasoline,CUV,0.06422264868924121
-Jeep,Gladiator,Gasoline,Pickup,0.027399478184131132
-Jeep,Grand Cherokee,Flex Fuel (E85),SUV,0.07240213598472967
-Jeep,Grand Cherokee,Gasoline,SUV,0.09885632582298931
-Jeep,Grand Cherokee,Hybrid Electric (HEV),SUV,0.09500043571940642
-Jeep,Grand Cherokee L,Gasoline,SUV,0.06529942914115838
-Jeep,Liberty,Gasoline,SUV,0.09040538274419774
-Jeep,Patriot,Gasoline,CUV,0.05114503783361335
-Jeep,Renegade,Flex Fuel (E85),CUV,0.026593897944072298
-Jeep,Renegade,Gasoline,CUV,0.040270809589125545
-Jeep,Wrangler,Gasoline,SUV,0.030308634685714875
-Jeep,Wrangler 4-Door,Gasoline,SUV,0.07735741523604966
-Jeep,Wrangler Jk Unlimited,Gasoline,SUV,0.03557263425099755
-Jeep,Wrangler Unlimited,Gasoline,SUV,0.027920629628370386
-Jeep,Wrangler Unlimited,Hybrid Electric (HEV),SUV,0.14563389396316606
-Kia,Carnival,Gasoline,Minivan,0.09177438789549486
-Kia,Ev6,Battery Electric (BEV),CUV,0.14807596040673854
-Kia,Forte,Gasoline,Car,0.06194299090617472
-Kia,K5,Gasoline,Car,0.06552091248120595
-Kia,Niro,Battery Electric (BEV),CUV,0.093678025582285
-Kia,Niro,Hybrid Electric (HEV),CUV,0.06012490068529819
-Kia,Niro,Plug-In Hybrid Electric (PHEV),CUV,0.03517697183823165
-Kia,Optima,Gasoline,Car,0.054673894645959176
-Kia,Optima,Hybrid Electric (HEV),Car,0.07102986588634697
-Kia,Optima,Plug-In Hybrid Electric (PHEV),Car,0.07255460236054845
-Kia,Rondo,Gasoline,Minivan,0.2641110749145832
-Kia,Sedona,Gasoline,Minivan,0.09179554181312044
-Kia,Sorento,Gasoline,CUV,0.08360936741196379
-Kia,Sorento,Hybrid Electric (HEV),CUV,0.07583473297417476
-Kia,Sorento,Plug-In Hybrid Electric (PHEV),CUV,0.14088417584757695
-Kia,Soul,Battery Electric (BEV),Car,0.05987369711129353
-Kia,Soul,Gasoline,Car,0.047946317045026055
-Kia,Sportage,Gasoline,CUV,0.06172402534855981
-Kia,Sportage,Hybrid Electric (HEV),CUV,0.05096647550470823
-Kia,Telluride,Gasoline,CUV,0.07647048918561561
-Land Rover,LR4,Gasoline,SUV,0.12927308898648182
-Land Rover,Range Rover,Gasoline,SUV,0.13589940337855422
-Land Rover,Range Rover Sport,Flex Fuel (E85),SUV,0.12147361627934217
-Land Rover,Range Rover Sport,Gasoline,SUV,0.1201202191865346
-Land Rover,Range Rover Sport,Hybrid Electric (HEV),SUV,0.21062371555085946
-Lexus,CT,Hybrid Electric (HEV),Car,0.057789898997052336
-Lexus,ES,Gasoline,Car,0.08274901234938259
-Lexus,ES Hybrid,Hybrid Electric (HEV),Car,0.07285708165996674
-Lexus,GX,Gasoline,SUV,0.08748628963951455
-Lexus,HS,Hybrid Electric (HEV),Car,0.08114871474357
-Lexus,IS,Gasoline,Car,0.07188861598387852
-Lexus,LX,Gasoline,SUV,0.09162693774886677
-Lexus,NX,Gasoline,CUV,0.056063424256279304
-Lexus,NX Hybrid,Hybrid Electric (HEV),CUV,0.059352641731022615
-Lexus,RX,Gasoline,CUV,0.0909893724341927
-Lexus,RX,Hybrid Electric (HEV),CUV,0.12003748848761786
-Lexus,RX Hybrid,Hybrid Electric (HEV),CUV,0.06641778870975135
-Lexus,RZ,Battery Electric (BEV),CUV,0.10123022852921071
-Lexus,UX Hybrid,Hybrid Electric (HEV),CUV,0.04877705245852626
-Lincoln,MKC,Gasoline,CUV,0.08511248353011147
-Lincoln,MKX,Gasoline,CUV,0.10444654296598022
-Lincoln,MKZ,Gasoline,Car,0.095165401037835
-Lincoln,MKZ,Hybrid Electric (HEV),Car,0.08328426579253423
-Lincoln,Navigator,Flex Fuel (E85),SUV,0.10758589382100125
-Lincoln,Navigator,Gasoline,SUV,0.13470328433610312
-Lincoln,Town Car,Flex Fuel (E85),Car,0.10628102270242645
-MINI,Cooper,Gasoline,Car,0.07480455909975725
-MINI,Countryman,Gasoline,CUV,0.08096765210333234
-MINI,Hardtop 2 Door,Battery Electric (BEV),Car,0.07527943244768986
-Mazda,CX-30,Gasoline,CUV,0.02963555167888765
-Mazda,CX-5,Gasoline,CUV,0.04830910619688222
-Mazda,CX-9,Gasoline,CUV,0.10125342761363565
-Mazda,Mazda3,Gasoline,Car,0.06907149330411866
-Mazda,Mazda5,Gasoline,Minivan,0.05614528636904681
-Mazda,Mazda6,Gasoline,Car,0.05761126004649564
-Mercedes-Benz,B-Class,Battery Electric (BEV),Minivan,0.06215964512574279
-Mercedes-Benz,C-Class,Flex Fuel (E85),Car,0.1386023311209299
-Mercedes-Benz,C-Class,Gasoline,Car,0.08273902634497432
-Mercedes-Benz,C-Class Sedan,Gasoline,Car,0.09644807794457111
-Mercedes-Benz,E-Class,Flex Fuel (E85),Car,0.06816148923450527
-Mercedes-Benz,E-Class,Gasoline,Car,0.12252408547004956
-Mercedes-Benz,E-Class,Hybrid Electric (HEV),Car,0.1856468534520197
-Mercedes-Benz,EQB,Battery Electric (BEV),CUV,0.23743354371268277
-Mercedes-Benz,EQE,Battery Electric (BEV),Car,0.30658993068547546
-Mercedes-Benz,EQE SUV,Battery Electric (BEV),CUV,0.28542670776860624
-Mercedes-Benz,EQS,Battery Electric (BEV),CUV,0.304924336574536
-Mercedes-Benz,EQS SUV,Battery Electric (BEV),CUV,0.24515105762317357
-Mercedes-Benz,G-Class,Gasoline,SUV,0.051878214077111684
-Mercedes-Benz,GL-Class,Gasoline,CUV,0.12702916645240248
-Mercedes-Benz,GLA-Class,Gasoline,CUV,0.0673406741465491
-Mercedes-Benz,GLC,Gasoline,CUV,0.13911126194517254
-Mercedes-Benz,GLC-Class,Gasoline,CUV,0.038476339350565714
-Mercedes-Benz,GLE,Gasoline,CUV,0.11046832107408489
-Mercedes-Benz,GLE-Class,Gasoline,CUV,0.10548296902904875
-Mercedes-Benz,GLK-Class,Gasoline,CUV,0.08859465045060544
-Mercedes-Benz,M-Class,Gasoline,CUV,0.1055708728828364
-Mercedes-Benz,R-Class,Gasoline,Minivan,0.1681497551002351
-Mercedes-Benz,S-Class,Gasoline,Car,0.12809915912344172
-Mercury,Grand Marquis,Flex Fuel (E85),Car,0.09077772609647239
-Mercury,Mountaineer,Gasoline,SUV,0.09631953348741973
-Mitsubishi,Outlander,Gasoline,CUV,0.062364437850041865
-Mitsubishi,Outlander Sport,Gasoline,CUV,0.06029913006781673
-Mitsubishi,i-MiEV,Battery Electric (BEV),Car,0.08287636126089637
-Nissan,Altima,Gasoline,Car,0.07314971260220748
-Nissan,Altima Sedan,Gasoline,Car,0.0511447795319937
-Nissan,Ariya,Battery Electric (BEV),CUV,0.2184675419904154
-Nissan,Armada,Gasoline,SUV,0.09427851560877776
-Nissan,Cube,Gasoline,Minivan,0.05927111408987784
-Nissan,Frontier,Gasoline,Pickup,0.039960487360769514
-Nissan,Juke,Gasoline,CUV,0.0392778995366837
-Nissan,Kicks,Gasoline,CUV,0.034226061734329294
-Nissan,Leaf,Battery Electric (BEV),Car,0.12479355973940698
-Nissan,Maxima,Gasoline,Car,0.08325856696767331
-Nissan,Murano,Gasoline,CUV,0.07928548002447056
-Nissan,Pathfinder,Gasoline,CUV,0.08997917285723878
-Nissan,Pathfinder Hybrid,Hybrid Electric (HEV),CUV,0.07678560996303352
-Nissan,Quest,Gasoline,Minivan,0.0734980142244398
-Nissan,Rogue,Gasoline,CUV,0.0687003826874939
-Nissan,Rogue,Hybrid Electric (HEV),CUV,0.05087450098737789
-Nissan,Rogue Select,Gasoline,CUV,0.03864983178527093
-Nissan,Rogue Sport,Gasoline,CUV,0.03476495847062
-Nissan,Sentra,Gasoline,Car,0.05067125407070283
-Nissan,Titan,Flex Fuel (E85),Pickup,0.016743481235288016
-Nissan,Titan,Gasoline,Pickup,0.057240587086448746
-Nissan,Versa Note,Gasoline,Car,0.030286898642866378
-Nissan,Versa Sedan,Gasoline,Car,0.05200646550810095
-Nissan,Xterra,Gasoline,SUV,0.08435489386295636
-Polestar,2,Battery Electric (BEV),Car,0.20090115859534496
-Porsche,Cayenne,Hybrid Electric (HEV),CUV,0.10191454311558101
-Porsche,Macan,Gasoline,CUV,0.09105034785023469
-Porsche,Panamera,Hybrid Electric (HEV),Car,0.11557787732145597
-Porsche,Taycan,Battery Electric (BEV),Car,0.11912233372699854
-RAM,RAM 1500,Gasoline,Pickup,0.09289733461625593
-RAM,RAM 1500 Classic,Flex Fuel (E85),Pickup,0.044700404517767245
-RAM,RAM 1500 Classic,Gasoline,Pickup,0.030535376554468252
-RAM,RAM 1500 Pickup,Flex Fuel (E85),Pickup,0.04194536033559293
-RAM,RAM 1500 Pickup,Gasoline,Pickup,0.045382961666744936
-RAM,RAM 2500 Pickup,Gasoline,Pickup,0.047699040698946926
-Rivian,R1s,Battery Electric (BEV),SUV,0.0400696493789201
-Rivian,R1t,Battery Electric (BEV),Pickup,0.04396621944780876
-Saturn,VUE,Gasoline,CUV,0.05954006355233832
-Smart,Fortwo,Battery Electric (BEV),Car,0.03785920303837931
-Subaru,Ascent,Gasoline,CUV,0.0844573927975869
-Subaru,Crosstrek,Gasoline,CUV,0.0409899046629979
-Subaru,Crosstrek,Hybrid Electric (HEV),CUV,0.06042535486621803
-Subaru,Forester,Gasoline,CUV,0.07458947106532465
-Subaru,Impreza,Gasoline,Car,0.06313544280914285
-Subaru,Legacy,Gasoline,Car,0.07189146743325314
-Subaru,Outback,Gasoline,Car,0.07281180264737674
-Subaru,Solterra,Battery Electric (BEV),CUV,0.2496023861804042
-Subaru,WRX,Gasoline,Car,0.052651709795964785
-Subaru,XV Crosstrek,Gasoline,CUV,0.03748438050684899
-Subaru,XV Crosstrek,Hybrid Electric (HEV),CUV,0.02524696080840927
-Tesla,Cybertruck,Battery Electric (BEV),Pickup,0.27437398713783634
-Tesla,Model 3,Battery Electric (BEV),Car,0.06764792688710375
-Tesla,Model S,Battery Electric (BEV),Car,0.11256498337233312
-Tesla,Model X,Battery Electric (BEV),CUV,0.1296739159130389
-Tesla,Model Y,Battery Electric (BEV),CUV,0.11786461309368357
-Toyota,4runner,Gasoline,SUV,0.0340956976975495
-Toyota,Avalon,Gasoline,Car,0.07271995210915871
-Toyota,Avalon,Hybrid Electric (HEV),Car,0.07810881118348778
-Toyota,C-Hr,Gasoline,CUV,0.0458131966199552
-Toyota,Camry,Gasoline,Car,0.055668119468191724
-Toyota,Camry,Hybrid Electric (HEV),Car,0.07133272579908523
-Toyota,Corolla,Gasoline,Car,0.031778214477718
-Toyota,FJ Cruiser,Gasoline,SUV,0.030373898814800904
-Toyota,Highlander,Gasoline,CUV,0.06438344343881364
-Toyota,Highlander,Hybrid Electric (HEV),CUV,0.08652546216043056
-Toyota,Mirai,Fuel Cell,Car,0.15197772007287835
-Toyota,Prius,Hybrid Electric (HEV),Car,0.07666351939654548
-Toyota,Prius C,Hybrid Electric (HEV),Car,0.03716003104027055
-Toyota,Prius Plug-In,Plug-In Hybrid Electric (PHEV),Car,0.05433869670174074
-Toyota,Prius Prime,Plug-In Hybrid Electric (PHEV),Car,0.03886459549107757
-Toyota,Prius V,Hybrid Electric (HEV),Car,0.10837282450932839
-Toyota,Prius V,Hybrid Electric (HEV),Minivan,0.04007036655179663
-Toyota,RAV4,Battery Electric (BEV),CUV,0.015979891530107593
-Toyota,RAV4,Gasoline,CUV,0.0438910117962068
-Toyota,RAV4,Hybrid Electric (HEV),CUV,0.03369124270139712
-Toyota,Sequoia,Flex Fuel (E85),SUV,0.07226907216151113
-Toyota,Sequoia,Gasoline,SUV,0.07883730659445587
-Toyota,Sienna,Gasoline,Minivan,0.07130078500809767
-Toyota,Sienna,Hybrid Electric (HEV),Minivan,0.02993407285323879
-Toyota,Tacoma,Gasoline,Pickup,0.016558569306618476
-Toyota,Tundra,Flex Fuel (E85),Pickup,0.03363584120503238
-Toyota,Tundra,Gasoline,Pickup,0.03660149370901178
-Toyota,Venza,Gasoline,CUV,0.047620766387937885
-Toyota,Venza,Hybrid Electric (HEV),CUV,0.04330760148924262
-Toyota,bZ4X,Battery Electric (BEV),CUV,0.19346762028606568
-Volkswagen,Atlas,Gasoline,CUV,0.07144988656939821
-Volkswagen,E-Golf,Battery Electric (BEV),Car,0.05718309436388347
-Volkswagen,ID.4,Battery Electric (BEV),CUV,0.11572729294186324
-Volkswagen,Jetta,Gasoline,Car,0.0708315152750757
-Volkswagen,Jetta,Hybrid Electric (HEV),Car,0.043851108097731295
-Volkswagen,Passat,Gasoline,Car,0.06936907215846633
-Volkswagen,Routan,Flex Fuel (E85),Minivan,0.13096184178763415
-Volkswagen,Routan,Gasoline,Minivan,0.11823922450239699
-Volkswagen,Taos,Gasoline,CUV,0.08817029554391775
-Volkswagen,Tiguan,Gasoline,CUV,0.0977618134832644
-Volkswagen,Touareg,Hybrid Electric (HEV),SUV,0.09110492904159495
-Volkswagen,Touareg 2,Hybrid Electric (HEV),SUV,0.11855530837184558
-Volvo,C40,Battery Electric (BEV),CUV,0.15529923581642469
-Volvo,Xc40,Battery Electric (BEV),CUV,0.10692606366774227
-Volvo,Xc60,Gasoline,CUV,0.12533811305591513
-Volvo,Xc90,Gasoline,CUV,0.12531276368758282
+Acura,MDX,Gasoline,CUV,0.006852365889162049
+Acura,MDX,Hybrid Electric (HEV),CUV,0.006030162321571608
+Acura,RDX,Gasoline,CUV,0.006988454265333677
+Acura,TL,Gasoline,Car,0.006791014527402606
+Acura,TLX,Gasoline,Car,0.00466198933792672
+Audi,A3,Diesel,Car,6.841045703500637e-4
+Audi,A3 Sedan,Diesel,Car,0.007538037069875547
+Audi,A3 Sportback e-tron,Plug-In Hybrid Electric (PHEV),Car,0.004642108031772341
+Audi,A4,Flex Fuel (E85),Car,0.004012463099647645
+Audi,A4,Gasoline,Car,0.00468810119707308
+Audi,A5,Flex Fuel (E85),Car,0.006478023500022023
+Audi,A5 Cabriolet,Flex Fuel (E85),Car,0.006654547617181539
+Audi,A6,Diesel,Car,9.585740047489688e-4
+Audi,A8,Diesel,Car,0.0036197557519385137
+Audi,Allroad,Flex Fuel (E85),Car,0.0034016332500101942
+Audi,Q3,Gasoline,CUV,0.008432874162839443
+Audi,Q5,Diesel,CUV,3.969619336636754e-4
+Audi,Q5,Flex Fuel (E85),CUV,0.007145909274276496
+Audi,Q5,Gasoline,CUV,0.004426003704776416
+Audi,Q5,Hybrid Electric (HEV),CUV,0.008058396079343666
+Audi,Q5,Plug-In Hybrid Electric (PHEV),CUV,0.001904352894802619
+Audi,Q7,Diesel,CUV,2.4878440885378605e-4
+Audi,Q7,Gasoline,CUV,0.009274237750817038
+Audi,Q7,Hybrid Electric (HEV),CUV,0.0011946666588246169
+Audi,Q8 e-tron,Battery Electric (BEV),CUV,0.005911791340380779
+Audi,e-tron,Battery Electric (BEV),CUV,5.130765063621201e-4
+BMW,2 Series,Gasoline,Car,0.0019074105255787455
+BMW,3 Series,Diesel,Car,0.0010386565789969326
+BMW,3 Series,Gasoline,Car,0.004606843005883765
+BMW,3 Series,Plug-In Hybrid Electric (PHEV),Car,0.007671689193138431
+BMW,4 Series,Gasoline,Car,0.005848496269199255
+BMW,5 Series,Diesel,Car,0.002951797996911809
+BMW,5 Series,Gasoline,Car,0.006003737370026241
+BMW,5 Series,Plug-In Hybrid Electric (PHEV),Car,0.0029315146867805453
+BMW,IX,Battery Electric (BEV),CUV,0.002468797913504739
+BMW,X1,Gasoline,CUV,0.004819622454281469
+BMW,X3,Diesel,CUV,0.002030129611408582
+BMW,X3,Gasoline,CUV,0.007481697205689364
+BMW,X3,Plug-In Hybrid Electric (PHEV),CUV,0.020194381398950467
+BMW,X5,Diesel,CUV,0.006447278848918492
+BMW,X5,Gasoline,CUV,0.010036703444931017
+BMW,X5,Plug-In Hybrid Electric (PHEV),CUV,0.00838855181739162
+BMW,X7,Gasoline,SUV,0.013169189086638
+BMW,i3,Battery Electric (BEV),Car,0.015353438529753127
+BMW,i3,Plug-In Hybrid Electric (PHEV),Car,0.008230748225478979
+BMW,i5,Battery Electric (BEV),Car,0.013367219327072188
+Buick,Enclave,Gasoline,CUV,0.00804621307792941
+Buick,Encore,Gasoline,CUV,0.004167483189997712
+Buick,Envision,Gasoline,CUV,0.0026756316803269176
+Buick,Lacrosse,Flex Fuel (E85),Car,0.0037837388556709595
+Buick,Lacrosse,Hybrid Electric (HEV),Car,0.005311851965310588
+Buick,Lucerne,Flex Fuel (E85),Car,0.0015027493106096745
+Buick,Regal,Flex Fuel (E85),Car,0.016485329095950685
+Buick,Verano,Flex Fuel (E85),Car,0.010366433738613345
+Cadillac,ATS,Flex Fuel (E85),Car,0.008339456760709796
+Cadillac,CTS Sedan,Flex Fuel (E85),Car,0.00848519914951018
+Cadillac,ELR,Plug-In Hybrid Electric (PHEV),Car,0.02040264265401437
+Cadillac,Escalade,Flex Fuel (E85),SUV,0.010751683307192339
+Cadillac,Escalade,Gasoline,SUV,0.005852140812480977
+Cadillac,Escalade,Hybrid Electric (HEV),SUV,0.021707575965732695
+Cadillac,Escalade ESV,Flex Fuel (E85),SUV,0.01482063408531642
+Cadillac,Escalade ESV,Gasoline,SUV,0.006255881542545194
+Cadillac,Optiq,Battery Electric (BEV),CUV,0.017053964408715205
+Cadillac,SRX,Flex Fuel (E85),CUV,0.00916600013235358
+Cadillac,SRX,Gasoline,CUV,0.005975490785361304
+Cadillac,Xt5,Gasoline,CUV,0.0032210236294835104
+Chevrolet,Avalanche,Flex Fuel (E85),Pickup,0.008894256528205413
+Chevrolet,Blazer,Gasoline,CUV,0.00227500261650071
+Chevrolet,Bolt EUV,Battery Electric (BEV),CUV,2.2718326235160458e-4
+Chevrolet,Bolt EV,Battery Electric (BEV),Car,0.012383571286096573
+Chevrolet,Camaro,Gasoline,Car,0.0030278052191230476
+Chevrolet,Captiva Sport,Flex Fuel (E85),CUV,0.00863714433873719
+Chevrolet,Colorado,Diesel,Pickup,0.003477826592170219
+Chevrolet,Colorado,Gasoline,Pickup,0.0029730725284033976
+Chevrolet,Cruze,Diesel,Car,0.008075615313890117
+Chevrolet,Cruze,Gasoline,Car,0.007431951525269431
+Chevrolet,Equinox,Diesel,CUV,0.005770105849019824
+Chevrolet,Equinox,Flex Fuel (E85),CUV,0.0067044058318590505
+Chevrolet,Equinox,Gasoline,CUV,0.002319034146081367
+Chevrolet,HHR,Flex Fuel (E85),Minivan,0.004868315945922297
+Chevrolet,Impala,Flex Fuel (E85),Car,0.007960444263125588
+Chevrolet,Impala,Gasoline,Car,0.010775543203284998
+Chevrolet,Impala Limited,Flex Fuel (E85),Car,0.005332539918024848
+Chevrolet,Malibu,Flex Fuel (E85),Car,0.00115097889899074
+Chevrolet,Malibu,Gasoline,Car,0.0035814296072487206
+Chevrolet,Malibu,Hybrid Electric (HEV),Car,0.0072786182123553145
+Chevrolet,Silverado 1500,Diesel,Pickup,0.003023401380265245
+Chevrolet,Silverado 1500,Flex Fuel (E85),Pickup,0.0031451808509733725
+Chevrolet,Silverado 1500,Gasoline,Pickup,1.0257348342601613e-4
+Chevrolet,Silverado 1500,Hybrid Electric (HEV),Pickup,0.007636456276771009
+Chevrolet,Silverado 2500hd,Diesel,Pickup,0.00222800583123417
+Chevrolet,Silverado 2500hd,Flex Fuel (E85),Pickup,0.005213705931271906
+Chevrolet,Silverado 2500hd,Gasoline,Pickup,0.002423726799131165
+Chevrolet,Silverado 3500,Diesel,Pickup,0.004982353561259867
+Chevrolet,Silverado 3500hd,Diesel,Pickup,0.0031178910841794805
+Chevrolet,Sonic,Gasoline,Car,0.008810847686301804
+Chevrolet,Spark,Battery Electric (BEV),Car,0.027212095551775173
+Chevrolet,Suburban,Diesel,SUV,0.0024820070077177236
+Chevrolet,Suburban,Flex Fuel (E85),SUV,0.006634481663515435
+Chevrolet,Suburban,Gasoline,SUV,0.0017375684395933844
+Chevrolet,Tahoe,Diesel,SUV,0.0038316948299950138
+Chevrolet,Tahoe,Flex Fuel (E85),SUV,0.005583467083946747
+Chevrolet,Tahoe,Gasoline,SUV,0.003574689102997075
+Chevrolet,Tahoe,Hybrid Electric (HEV),SUV,0.034639233068333275
+Chevrolet,Trailblazer,Gasoline,CUV,2.4044315216553702e-4
+Chevrolet,Traverse,Gasoline,CUV,0.010443591882635994
+Chevrolet,Trax,Gasoline,CUV,0.0037945008057578278
+Chevrolet,Volt,Plug-In Hybrid Electric (PHEV),Car,0.009664421938131329
+Chrysler,200,Flex Fuel (E85),Car,0.00540054415143898
+Chrysler,200,Gasoline,Car,0.007550451345426423
+Chrysler,300,Flex Fuel (E85),Car,0.0071202605828032395
+Chrysler,300,Gasoline,Car,0.0027893315438375366
+Chrysler,PT Cruiser,Gasoline,Minivan,0.0010804332696889851
+Chrysler,Pacifica,Flex Fuel (E85),Minivan,0.007105912913741186
+Chrysler,Pacifica,Gasoline,Minivan,0.004351475867257704
+Chrysler,Pacifica Hybrid,Plug-In Hybrid Electric (PHEV),Minivan,0.0022729005076070896
+Chrysler,Town & Country,Flex Fuel (E85),Minivan,0.011721694095181201
+Chrysler,Town & Country,Gasoline,Minivan,0.013835441599415854
+Dodge,Avenger,Flex Fuel (E85),Car,0.016844813262424374
+Dodge,Avenger,Gasoline,Car,0.009479365824741182
+Dodge,Challenger,Flex Fuel (E85),Car,0.008331246963810046
+Dodge,Challenger,Gasoline,Car,4.5191304835534574e-4
+Dodge,Charger,Battery Electric (BEV),Car,0.02601774776407728
+Dodge,Charger,Flex Fuel (E85),Car,0.009466188352410088
+Dodge,Charger,Gasoline,Car,0.0031461155276306663
+Dodge,Dart,Flex Fuel (E85),Car,0.003480006437156069
+Dodge,Dart,Gasoline,Car,0.008095753786154014
+Dodge,Durango,Flex Fuel (E85),SUV,0.009242413420452733
+Dodge,Durango,Gasoline,SUV,0.003612047125876927
+Dodge,Grand Caravan,Flex Fuel (E85),Minivan,0.0071146883572674735
+Dodge,Grand Caravan,Gasoline,Minivan,0.00936746095264085
+Dodge,Journey,Flex Fuel (E85),CUV,0.005320374092094182
+Dodge,Journey,Gasoline,CUV,0.006132289057854234
+Dodge,RAM 1500 Pickup,Flex Fuel (E85),Pickup,0.005138393945010145
+Dodge,RAM 1500 Pickup,Gasoline,Pickup,0.006640205811901945
+Dodge,RAM 2500 Pickup,Diesel,Pickup,0.011680473266627356
+Dodge,RAM 2500 Pickup,Gasoline,Pickup,0.018767272314405448
+Dodge,RAM 3500 Pickup,Diesel,Pickup,0.006241812204618613
+Fiat,500e,Battery Electric (BEV),Car,0.010730351301654117
+Fiat,500l,Gasoline,Minivan,0.00425479153606545
+Ford,C-Max,Hybrid Electric (HEV),Minivan,0.002959300549444044
+Ford,C-Max,Plug-In Hybrid Electric (PHEV),Minivan,0.008488823289137803
+Ford,Edge,Gasoline,CUV,0.002450675430018645
+Ford,Escape,Flex Fuel (E85),CUV,0.005071927908384621
+Ford,Escape,Gasoline,CUV,0.0037356616960383393
+Ford,Escape,Hybrid Electric (HEV),CUV,0.0039016618609728493
+Ford,Expedition,Flex Fuel (E85),SUV,0.010663596188406399
+Ford,Expedition,Gasoline,SUV,0.006645852721875012
+Ford,Explorer,Flex Fuel (E85),SUV,0.006884046324110216
+Ford,Explorer,Gasoline,SUV,0.004689891494174092
+Ford,Explorer,Hybrid Electric (HEV),SUV,0.003754822921010703
+Ford,Explorer Sport Trac,Gasoline,Pickup,0.010394763985984823
+Ford,F-150,Flex Fuel (E85),Pickup,0.0022307358933698618
+Ford,F-150,Gasoline,Pickup,0.0019462199391635515
+Ford,F-150,Hybrid Electric (HEV),Pickup,0.003426294862315604
+Ford,F-250 Super Duty,Diesel,Pickup,0.0023654606217965446
+Ford,F-250 Super Duty,Flex Fuel (E85),Pickup,0.006713672230510892
+Ford,F-250 Super Duty,Gasoline,Pickup,0.003606809949178391
+Ford,F-350 Super Duty,Diesel,Pickup,0.0034896203351475474
+Ford,F-350 Super Duty,Flex Fuel (E85),Pickup,0.005413576315685065
+Ford,F-350 Super Duty Chassis Cab,Diesel,Pickup,0.010523286511667784
+Ford,F-450 Super Duty,Diesel,Pickup,0.0023348350655149064
+Ford,Fiesta,Gasoline,Car,0.0074506548031026965
+Ford,Flex,Gasoline,CUV,0.006218582954450325
+Ford,Focus,Battery Electric (BEV),Car,0.018723026785711694
+Ford,Focus,Flex Fuel (E85),Car,0.0049031980337234105
+Ford,Focus,Gasoline,Car,0.0017726621041574964
+Ford,Fusion,Flex Fuel (E85),Car,0.010059951908925613
+Ford,Fusion,Gasoline,Car,0.00483016121831803
+Ford,Fusion,Hybrid Electric (HEV),Car,0.0062679513415559995
+Ford,Fusion Energi,Plug-In Hybrid Electric (PHEV),Car,0.005563639502189965
+Ford,Fusion Hybrid,Hybrid Electric (HEV),Car,3.882309534890549e-4
+Ford,Mustang,Gasoline,Car,0.001078195435664897
+Ford,Ranger,Gasoline,Pickup,0.004182804982086674
+Ford,Taurus,Flex Fuel (E85),Car,0.004706343416239767
+Ford,Taurus,Gasoline,Car,0.01294501206017129
+Ford,Transit Connect,Gasoline,Minivan,0.0051875805011935006
+GMC,Acadia,Gasoline,CUV,0.007209790131248672
+GMC,Canyon,Diesel,Pickup,0.005416384308540079
+GMC,Canyon,Gasoline,Pickup,0.0036566925816030604
+GMC,Sierra 1500,Diesel,Pickup,0.004219361411434086
+GMC,Sierra 1500,Flex Fuel (E85),Pickup,0.0043810215777803085
+GMC,Sierra 1500,Gasoline,Pickup,0.0022802768888318115
+GMC,Sierra 1500,Hybrid Electric (HEV),Pickup,0.0029858413375464243
+GMC,Sierra 1500 Denali,Diesel,Pickup,0.003638861471030319
+GMC,Sierra 1500 Denali,Flex Fuel (E85),Pickup,0.00325948562237377
+GMC,Sierra 1500 Denali,Gasoline,Pickup,0.002326079649256574
+GMC,Sierra 1500 Limited,Gasoline,Pickup,0.002211352042568393
+GMC,Sierra 2500 Denali HD,Diesel,Pickup,0.0032422310253880093
+GMC,Sierra 2500hd,Diesel,Pickup,0.003876821361753713
+GMC,Sierra 2500hd,Flex Fuel (E85),Pickup,0.004204758030316169
+GMC,Sierra 3500,Diesel,Pickup,0.006197200675816528
+GMC,Sierra 3500 Denali HD,Diesel,Pickup,0.002886292678771607
+GMC,Sierra 3500hd,Diesel,Pickup,0.0032276410207506823
+GMC,Sierra EV,Battery Electric (BEV),Pickup,0.005256358884363932
+GMC,Terrain,Diesel,CUV,0.0072215583993208154
+GMC,Terrain,Flex Fuel (E85),CUV,0.007040421627178328
+GMC,Terrain,Gasoline,CUV,0.003423595052665207
+GMC,Yukon,Diesel,SUV,0.0028090590190479325
+GMC,Yukon,Flex Fuel (E85),SUV,0.007141606290380964
+GMC,Yukon,Gasoline,SUV,0.0068916089956906346
+GMC,Yukon,Hybrid Electric (HEV),SUV,0.02163458846448385
+GMC,Yukon XL,Diesel,SUV,0.0032004819736717316
+GMC,Yukon XL,Flex Fuel (E85),SUV,0.007496831987885533
+GMC,Yukon XL,Gasoline,SUV,0.0063133878656412845
+Honda,Accord,Gasoline,Car,0.004688243647650414
+Honda,Accord,Hybrid Electric (HEV),Car,0.0054336674210997415
+Honda,CR-V,Gasoline,CUV,0.005069625516681331
+Honda,CR-V,Hybrid Electric (HEV),CUV,0.0033662758124708425
+Honda,CR-Z,Hybrid Electric (HEV),Car,0.0070200148524733885
+Honda,Civic,Gasoline,Car,0.004067960130087034
+Honda,Civic,Hybrid Electric (HEV),Car,0.010308715888161402
+Honda,Civic Hatchback,Gasoline,Car,0.0010654697871365082
+Honda,Clarity,Plug-In Hybrid Electric (PHEV),Car,0.006058533543846112
+Honda,FIT,Gasoline,Car,0.0050549656121837705
+Honda,HR-V,Gasoline,CUV,0.0027845890131832363
+Honda,Insight,Hybrid Electric (HEV),Car,0.007689269835824186
+Honda,Odyssey,Gasoline,Minivan,0.007778421421488546
+Honda,Passport,Gasoline,SUV,0.002374561416500498
+Honda,Pilot,Gasoline,CUV,0.006452639092193846
+Honda,Ridgeline,Gasoline,Pickup,0.004032361866876499
+Hyundai,Accent,Gasoline,Car,0.005348068700429143
+Hyundai,Elantra,Gasoline,Car,0.005019087506763609
+Hyundai,Elantra,Hybrid Electric (HEV),Car,0.0025617644746117607
+Hyundai,Ioniq,Battery Electric (BEV),Car,0.012168111139555071
+Hyundai,Ioniq,Hybrid Electric (HEV),Car,0.003961798718403298
+Hyundai,Ioniq,Plug-In Hybrid Electric (PHEV),Car,0.006424257908174469
+Hyundai,Kona,Gasoline,CUV,8.613103997719973e-4
+Hyundai,Kona EV,Battery Electric (BEV),CUV,0.019770596300753174
+Hyundai,Nexo,Fuel Cell,CUV,8.34249564132028e-4
+Hyundai,Palisade,Gasoline,CUV,0.007381736998648636
+Hyundai,Santa Fe,Gasoline,CUV,0.005296281112457724
+Hyundai,Santa Fe,Hybrid Electric (HEV),CUV,0.004015765307367358
+Hyundai,Santa Fe Sport,Gasoline,CUV,9.35242542325132e-4
+Hyundai,Sonata,Gasoline,Car,0.005246256527774107
+Hyundai,Sonata Hybrid,Hybrid Electric (HEV),Car,0.006615270475506474
+Hyundai,Sonata Plug-In Hybrid,Plug-In Hybrid Electric (PHEV),Car,0.0047098999223275095
+Hyundai,Tucson,Gasoline,CUV,0.0038516932591255992
+Infiniti,Q50,Gasoline,Car,0.0024006816841157796
+Infiniti,Q50,Hybrid Electric (HEV),Car,0.007279787298854257
+Infiniti,QX,Gasoline,SUV,0.0091199387568782209
+Infiniti,Qx60,Gasoline,CUV,0.005429023933776422
+Infiniti,Qx60,Hybrid Electric (HEV),CUV,0.0209200973419974
+Infiniti,Qx80,Gasoline,SUV,0.005207800204802049
+Jaguar,F-Pace,Diesel,CUV,0.0032148486990385416
+Jeep,ALL-New Wrangler Unlimited,Gasoline,SUV,0.004964277970803677
+Jeep,Cherokee,Flex Fuel (E85),SUV,0.007862020824667137
+Jeep,Cherokee,Gasoline,SUV,0.004103490505436125
+Jeep,Compass,Gasoline,CUV,0.004491091554276738
+Jeep,Grand Cherokee,Diesel,SUV,0.009438691547765998
+Jeep,Grand Cherokee,Flex Fuel (E85),SUV,0.007273900715957793
+Jeep,Grand Cherokee,Gasoline,SUV,0.004120269582438829
+Jeep,Liberty,Gasoline,SUV,0.007168014013960722
+Jeep,Patriot,Gasoline,CUV,0.006472664476174561
+Jeep,Renegade,Flex Fuel (E85),CUV,0.0017608984183238308
+Jeep,Renegade,Gasoline,CUV,0.0014793159766650632
+Jeep,Wrangler,Gasoline,SUV,0.0024000823483546485
+Jeep,Wrangler 4-Door,Gasoline,SUV,0.0020853193902840017
+Jeep,Wrangler Jk Unlimited,Gasoline,SUV,0.003740934615242497
+Jeep,Wrangler Unlimited,Diesel,SUV,0.006980720821302966
+Jeep,Wrangler Unlimited,Gasoline,SUV,0.0021621789779942002
+Jeep,Wrangler Unlimited,Plug-In Hybrid Electric (PHEV),SUV,7.422830506990108e-4
+Kia,Carnival,Gasoline,Minivan,9.335243083182787e-4
+Kia,Forte,Gasoline,Car,0.008099664401875262
+Kia,K5,Gasoline,Car,0.005125373381643761
+Kia,Niro,Battery Electric (BEV),CUV,0.0032524488753700176
+Kia,Niro,Hybrid Electric (HEV),CUV,0.007253089331442197
+Kia,Niro,Plug-In Hybrid Electric (PHEV),CUV,0.0019361766076497755
+Kia,Optima,Gasoline,Car,0.004824904941706842
+Kia,Optima,Hybrid Electric (HEV),Car,0.007028453220916719
+Kia,Optima,Plug-In Hybrid Electric (PHEV),Car,0.005784676957290458
+Kia,Sedona,Gasoline,Minivan,0.00917955362879641
+Kia,Seltos,Gasoline,CUV,0.0012775013126821166
+Kia,Sorento,Gasoline,CUV,0.00774086131480578
+Kia,Sorento,Hybrid Electric (HEV),CUV,0.0030798816548160968
+Kia,Soul,Battery Electric (BEV),Car,0.01760544143260434
+Kia,Soul,Gasoline,Car,0.007349451108277116
+Kia,Sportage,Gasoline,CUV,0.005780130999595401
+Kia,Sportage,Hybrid Electric (HEV),CUV,0.006994824599546923
+Kia,Sportage,Plug-In Hybrid Electric (PHEV),CUV,0.005476910826228143
+Kia,Telluride,Gasoline,CUV,0.005000303630279479
+Land Rover,Defender,Hybrid Electric (HEV),SUV,0.0012495458499045542
+Land Rover,Discovery,Diesel,CUV,0.00248086567208039
+Land Rover,LR4,Gasoline,SUV,0.0071002219617317675
+Land Rover,Range Rover,Diesel,SUV,0.0038245659140768717
+Land Rover,Range Rover,Flex Fuel (E85),SUV,0.008848843552187624
+Land Rover,Range Rover,Gasoline,SUV,0.007806871576680696
+Land Rover,Range Rover,Hybrid Electric (HEV),SUV,0.010619454077982038
+Land Rover,Range Rover,Plug-In Hybrid Electric (PHEV),SUV,8.599531211764821e-4
+Land Rover,Range Rover Evoque,Hybrid Electric (HEV),CUV,0.0032412929368393906
+Land Rover,Range Rover Sport,Diesel,SUV,0.008653053688888912
+Land Rover,Range Rover Sport,Flex Fuel (E85),SUV,0.007668468737713097
+Land Rover,Range Rover Sport,Gasoline,SUV,0.010011475030240136
+Land Rover,Range Rover Sport,Hybrid Electric (HEV),SUV,0.009468560154604067
+Land Rover,Range Rover Sport,Plug-In Hybrid Electric (PHEV),SUV,0.012224030583038004
+Land Rover,Range Rover Velar,Diesel,CUV,0.0040842035410570965
+Lexus,CT,Hybrid Electric (HEV),Car,0.0035030273229302855
+Lexus,ES,Gasoline,Car,0.005803059223279727
+Lexus,ES,Hybrid Electric (HEV),Car,0.005396176110986417
+Lexus,ES Hybrid,Hybrid Electric (HEV),Car,0.006736565619825607
+Lexus,GX,Gasoline,SUV,0.005001459644677464
+Lexus,IS,Gasoline,Car,0.006366175486035908
+Lexus,LX,Gasoline,SUV,0.005386780180885897
+Lexus,NX,Gasoline,CUV,0.005993013504744238
+Lexus,NX,Hybrid Electric (HEV),CUV,0.007210284919919818
+Lexus,NX Hybrid,Hybrid Electric (HEV),CUV,0.01015575952682135
+Lexus,NX PHEV,Plug-In Hybrid Electric (PHEV),CUV,3.5567501187017125e-4
+Lexus,RX,Gasoline,CUV,0.006150407889269016
+Lexus,RX,Hybrid Electric (HEV),CUV,0.006732939976257346
+Lexus,RX Hybrid,Hybrid Electric (HEV),CUV,0.006805685292619601
+Lexus,RX PHEV,Plug-In Hybrid Electric (PHEV),CUV,0.0024616244295349032
+Lexus,UX,Hybrid Electric (HEV),CUV,0.006310118492529715
+Lexus,UX Hybrid,Hybrid Electric (HEV),CUV,0.005090922385323937
+Lincoln,Aviator,Plug-In Hybrid Electric (PHEV),CUV,0.0038742698499633077
+Lincoln,MKC,Gasoline,CUV,0.006422754064130509
+Lincoln,MKX,Gasoline,CUV,0.006051233375108933
+Lincoln,MKZ,Gasoline,Car,0.005122526975716579
+Lincoln,MKZ,Hybrid Electric (HEV),Car,0.00677826239145185
+Lincoln,Navigator,Flex Fuel (E85),SUV,0.011469658073984701
+Lincoln,Navigator,Gasoline,SUV,0.007414360923294505
+Lincoln,Town Car,Flex Fuel (E85),Car,0.011405857219961568
+MINI,Cooper,Gasoline,Car,0.0038044276683545375
+MINI,Countryman,Gasoline,CUV,0.00402054520593742
+MINI,Countryman,Plug-In Hybrid Electric (PHEV),CUV,0.0058483982357598885
+MINI,Hardtop 2 Door,Battery Electric (BEV),Car,0.0024321087402601194
+Mazda,CX-5,Gasoline,CUV,0.0034636974819229893
+Mazda,CX-9,Gasoline,CUV,0.007061000659860706
+Mazda,Mazda3,Gasoline,Car,0.005581906403379633
+Mazda,Mazda5,Gasoline,Minivan,0.007724102002386046
+Mazda,Mazda6,Gasoline,Car,0.004038486038312694
+Mercedes-Benz,B-Class,Battery Electric (BEV),Minivan,0.009892154272856946
+Mercedes-Benz,C-Class,Flex Fuel (E85),Car,0.005879570716985416
+Mercedes-Benz,C-Class,Gasoline,Car,0.005883131516226547
+Mercedes-Benz,C-Class,Plug-In Hybrid Electric (PHEV),Car,0.0055481455737884655
+Mercedes-Benz,C-Class Sedan,Gasoline,Car,0.0026574332044254634
+Mercedes-Benz,C-Class Sedan,Plug-In Hybrid Electric (PHEV),Car,0.00725726594265963
+Mercedes-Benz,E-Class,Diesel,Car,0.004245177925210619
+Mercedes-Benz,E-Class,Flex Fuel (E85),Car,0.006800313089990961
+Mercedes-Benz,E-Class,Gasoline,Car,0.005170843716577944
+Mercedes-Benz,E-Class,Hybrid Electric (HEV),Car,0.00991583694183562
+Mercedes-Benz,G-Class,Gasoline,SUV,0.007347896982042856
+Mercedes-Benz,GL-Class,Diesel,CUV,0.0035926428723068726
+Mercedes-Benz,GL-Class,Gasoline,CUV,0.008782516714248567
+Mercedes-Benz,GLA-Class,Gasoline,CUV,0.0041427511248484095
+Mercedes-Benz,GLC,Gasoline,CUV,0.004433461012729012
+Mercedes-Benz,GLC,Plug-In Hybrid Electric (PHEV),CUV,0.009111663393074121
+Mercedes-Benz,GLC-Class,Gasoline,CUV,0.0021770236860189085
+Mercedes-Benz,GLE,Gasoline,CUV,0.006254365809799323
+Mercedes-Benz,GLE,Hybrid Electric (HEV),CUV,0.00571106553211731
+Mercedes-Benz,GLE,Plug-In Hybrid Electric (PHEV),CUV,0.018295002043202335
+Mercedes-Benz,GLE-Class,Gasoline,CUV,0.005265317031234673
+Mercedes-Benz,GLE-Class,Plug-In Hybrid Electric (PHEV),CUV,0.005419139462610634
+Mercedes-Benz,GLK-Class,Diesel,CUV,0.0021181150446923924
+Mercedes-Benz,GLK-Class,Gasoline,CUV,0.006998697519310815
+Mercedes-Benz,M-Class,Diesel,CUV,6.526878375288092e-4
+Mercedes-Benz,M-Class,Gasoline,CUV,0.00893918269215388
+Mercedes-Benz,R-Class,Gasoline,Minivan,0.008659589092814834
+Mercedes-Benz,S-Class,Diesel,Car,0.02435608131304301
+Mercedes-Benz,S-Class,Gasoline,Car,0.006328156809719876
+Mercedes-Benz,S-Class,Plug-In Hybrid Electric (PHEV),Car,0.011816267689225834
+Mitsubishi,Outlander,Gasoline,CUV,0.004305040400036431
+Mitsubishi,Outlander,Plug-In Hybrid Electric (PHEV),CUV,0.0061967821709318915
+Mitsubishi,Outlander Sport,Gasoline,CUV,0.004749597517373694
+Mitsubishi,i-MiEV,Battery Electric (BEV),Car,0.008825742049748175
+Nissan,Altima,Gasoline,Car,0.00621521761071675
+Nissan,Altima Sedan,Gasoline,Car,0.010995494645384185
+Nissan,Armada,Flex Fuel (E85),SUV,0.009817211453609143
+Nissan,Armada,Gasoline,SUV,0.006044084168068786
+Nissan,Cube,Gasoline,Minivan,0.009107358641061047
+Nissan,Frontier,Gasoline,Pickup,0.001927301579219165
+Nissan,Juke,Gasoline,CUV,0.0036663046300351443
+Nissan,Kicks,Gasoline,CUV,0.0015428220534811077
+Nissan,Leaf,Battery Electric (BEV),Car,0.0141757338091133
+Nissan,Maxima,Gasoline,Car,0.005471736667618021
+Nissan,Murano,Gasoline,CUV,0.004404719741184615
+Nissan,Pathfinder,Gasoline,CUV,0.006432121151081938
+Nissan,Pathfinder Hybrid,Hybrid Electric (HEV),CUV,0.016328276771938266
+Nissan,Quest,Gasoline,Minivan,0.0018759162615169522
+Nissan,Rogue,Gasoline,CUV,0.003032347970706728
+Nissan,Rogue,Hybrid Electric (HEV),CUV,0.003171184868258514
+Nissan,Rogue Select,Gasoline,CUV,0.007656474557868553
+Nissan,Sentra,Gasoline,Car,0.003363406411664993
+Nissan,Titan,Flex Fuel (E85),Pickup,0.0030501170403595124
+Nissan,Titan,Gasoline,Pickup,5.581685170086281e-4
+Nissan,Titan XD,Diesel,Pickup,0.005583372596140834
+Nissan,Versa Note,Gasoline,Car,0.0014877002552431406
+Nissan,Versa Sedan,Gasoline,Car,0.006868195688868983
+Nissan,Xterra,Gasoline,SUV,0.0025078855202476102
+Polestar,2,Battery Electric (BEV),Car,0.032470679161312965
+Porsche,Cayenne,Hybrid Electric (HEV),CUV,0.02038533817426913
+Porsche,Cayenne,Plug-In Hybrid Electric (PHEV),CUV,0.007974467253637374
+Porsche,Cayenne Coup,Plug-In Hybrid Electric (PHEV),CUV,0.002050980751052367
+Porsche,Macan,Battery Electric (BEV),CUV,0.024803152876483714
+Porsche,Macan,Gasoline,CUV,0.004756477389555647
+Porsche,Panamera,Plug-In Hybrid Electric (PHEV),Car,0.007371759105858522
+RAM,RAM 1500,Gasoline,Pickup,0.002427707747896135
+RAM,RAM 1500 Pickup,Diesel,Pickup,0.004213620159785214
+RAM,RAM 1500 Pickup,Flex Fuel (E85),Pickup,0.003636808078068654
+RAM,RAM 1500 Pickup,Gasoline,Pickup,0.0024032020222571893
+RAM,RAM 2500 Pickup,Diesel,Pickup,4.1086880349205934e-4
+RAM,RAM 2500 Pickup,Gasoline,Pickup,0.0038959004917011875
+RAM,RAM 3500 Pickup,Diesel,Pickup,6.631667504617411e-4
+Rivian,R1s,Battery Electric (BEV),SUV,0.0015642806100043538
+Smart,Fortwo,Battery Electric (BEV),Car,0.0018995090147696514
+Subaru,Ascent,Gasoline,CUV,0.004736356703300082
+Subaru,Crosstrek,Gasoline,CUV,0.003389313756287926
+Subaru,Crosstrek,Hybrid Electric (HEV),CUV,0.003265357526398671
+Subaru,Crosstrek,Plug-In Hybrid Electric (PHEV),CUV,0.0043333137409932165
+Subaru,Forester,Gasoline,CUV,0.006792329530322272
+Subaru,Impreza,Gasoline,Car,0.004779020315990867
+Subaru,Legacy,Gasoline,Car,0.0051220820198832895
+Subaru,Outback,Gasoline,Car,0.005397483513043255
+Subaru,WRX,Gasoline,Car,0.0035730967773783817
+Subaru,XV Crosstrek,Gasoline,CUV,0.004473163210006348
+Subaru,XV Crosstrek,Hybrid Electric (HEV),CUV,0.006028433405836919
+Tesla,Model 3,Battery Electric (BEV),Car,0.004974801703134357
+Tesla,Model S,Battery Electric (BEV),Car,0.013529888549917435
+Tesla,Model X,Battery Electric (BEV),CUV,0.00977349064344235
+Toyota,4runner,Gasoline,SUV,0.002379745704136793
+Toyota,Avalon,Gasoline,Car,0.0037472120707182643
+Toyota,Avalon,Hybrid Electric (HEV),Car,0.005984773470929516
+Toyota,C-Hr,Gasoline,CUV,0.0012651738265453405
+Toyota,Camry,Gasoline,Car,0.0039924492316621985
+Toyota,Camry,Hybrid Electric (HEV),Car,0.005579000056990746
+Toyota,Corolla,Gasoline,Car,0.0011802878142919138
+Toyota,Corolla Cross,Hybrid Electric (HEV),CUV,0.010425867490015506
+Toyota,FJ Cruiser,Gasoline,SUV,0.004398869700519059
+Toyota,Grand Highlander,Hybrid Electric (HEV),CUV,0.009519184015981397
+Toyota,Highlander,Gasoline,CUV,0.004308343255027158
+Toyota,Highlander,Hybrid Electric (HEV),CUV,0.007342789067562361
+Toyota,Mirai,Fuel Cell,Car,0.015002960563818779
+Toyota,Prius,Hybrid Electric (HEV),Car,0.006465805343662034
+Toyota,Prius C,Hybrid Electric (HEV),Car,0.005240059733793934
+Toyota,Prius Plug-In,Plug-In Hybrid Electric (PHEV),Car,0.008670692603820807
+Toyota,Prius Prime,Plug-In Hybrid Electric (PHEV),Car,0.0053274546783322885
+Toyota,Prius V,Hybrid Electric (HEV),Car,0.006582805696784044
+Toyota,Prius V,Hybrid Electric (HEV),Minivan,0.004804511028896341
+Toyota,RAV4,Battery Electric (BEV),CUV,0.03471054888403591
+Toyota,RAV4,Gasoline,CUV,0.0030867608142416403
+Toyota,RAV4,Hybrid Electric (HEV),CUV,0.00453220927764697
+Toyota,RAV4,Plug-In Hybrid Electric (PHEV),CUV,0.0031567350156503915
+Toyota,Sequoia,Flex Fuel (E85),SUV,0.005064889487965241
+Toyota,Sequoia,Gasoline,SUV,0.005017353728965501
+Toyota,Sienna,Gasoline,Minivan,0.005266773213095877
+Toyota,Tacoma,Gasoline,Pickup,6.627025784001761e-4
+Toyota,Tundra,Flex Fuel (E85),Pickup,0.0015758093916957705
+Toyota,Tundra,Gasoline,Pickup,0.0020727395134434445
+Toyota,Venza,Gasoline,CUV,0.003944551793096052
+Toyota,Venza,Hybrid Electric (HEV),CUV,0.0030226984607234497
+Volkswagen,Atlas,Gasoline,CUV,0.00548313342993112
+Volkswagen,Atlas Cross Sport,Gasoline,CUV,0.0034475179384898524
+Volkswagen,E-Golf,Battery Electric (BEV),Car,0.020340832146482635
+Volkswagen,Golf,Diesel,Car,7.819242336805088e-4
+Volkswagen,Golf Sportwagen,Diesel,Car,0.0023023664990102777
+Volkswagen,Jetta,Gasoline,Car,0.005484966497320221
+Volkswagen,Jetta,Hybrid Electric (HEV),Car,0.006919990049581437
+Volkswagen,Passat,Diesel,Car,0.005330426942380395
+Volkswagen,Passat,Gasoline,Car,0.006131129981566952
+Volkswagen,Routan,Flex Fuel (E85),Minivan,0.018025361502330473
+Volkswagen,Routan,Gasoline,Minivan,0.023520723884924433
+Volkswagen,Tiguan,Gasoline,CUV,0.0071207230984356995
+Volkswagen,Touareg,Diesel,SUV,0.004464960823473363
+Volkswagen,Touareg 2,Diesel,SUV,0.0012976441911919379
+Volvo,S60,Plug-In Hybrid Electric (PHEV),Car,0.011425217481986216
+Volvo,Xc60,Gasoline,CUV,0.007227778984705835
+Volvo,Xc60,Plug-In Hybrid Electric (PHEV),CUV,0.009343528167695458
+Volvo,Xc90,Gasoline,CUV,0.007519236231537718
+Volvo,Xc90,Plug-In Hybrid Electric (PHEV),CUV,0.00674749367774885

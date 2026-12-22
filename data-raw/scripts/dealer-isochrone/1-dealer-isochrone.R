@@ -1,218 +1,23 @@
 source(here::here("data-raw", "scripts", "0setup.R"))
-library(osrm)
+source(file.path(
+  Sys.getenv('OSRM_LOCAL', '~/gh/research/osrm-local'),
+  'R',
+  'osrm-local.R'
+))
 
-# For a given census tract, find the distances to all the dealerships
-# Avoids copy() by building a new data.table from vectors
-get_distances <- function(tract, coords_dealer, distance_filter) {
-  dists <- linear_dist(
-    coords_dealer$lat_d,
-    coords_dealer$lng_d,
-    tract$lat_c,
-    tract$lng_c
-  )
-  keep <- which(dists <= distance_filter)
-  if (length(keep) == 0) {
-    return(data.table(
-      dealer_id = character(0),
-      lat_d = numeric(0),
-      lng_d = numeric(0),
-      distance = numeric(0),
-      GEOID = character(0),
-      lat_c = numeric(0),
-      lng_c = numeric(0)
-    ))
-  }
-  ord <- order(dists[keep])
-  data.table(
-    dealer_id = coords_dealer$dealer_id[keep][ord],
-    lat_d = coords_dealer$lat_d[keep][ord],
-    lng_d = coords_dealer$lng_d[keep][ord],
-    distance = dists[keep][ord],
-    GEOID = tract$GEOID,
-    lat_c = tract$lat_c,
-    lng_c = tract$lng_c
-  )
-}
+# Finds the dealers within 30, 60 and 90 minutes' drive of every census
+# tract, using the local OSRM builds in osrm-local (~/gh/research/osrm-local).
+#
+# Every tract is routed to every dealer that could possibly be within 90
+# minutes, so the result is exact. The earlier version made single calls to
+# the public OSRM server and binary-searched dealers sorted by straight-line
+# distance, which assumed drive time always rises with straight-line distance.
+#
+# Routing takes hours, so run this detached:
+#   caffeinate -i nohup Rscript data-raw/scripts/dealer-isochrone/1-dealer-isochrone.R > isochrone.log 2>&1 &
+# Routes are cached, so a stopped run picks up where it left off.
 
-# Get travel time for a single (src, dst) pair, with optional caching
-# by dealer_id to avoid redundant OSRM calls across thresholds
-get_travel_time <- function(
-  src_lat,
-  src_lng,
-  dst_lat,
-  dst_lng,
-  cache = NULL,
-  cache_key = NULL
-) {
-  if (
-    !is.null(cache) && !is.null(cache_key) && exists(cache_key, envir = cache)
-  ) {
-    return(get(cache_key, envir = cache))
-  }
-
-  time <- tryCatch(
-    {
-      result <- osrmTable(
-        src = data.frame(lon = src_lng, lat = src_lat),
-        dst = data.frame(lon = dst_lng, lat = dst_lat),
-        measure = "duration"
-      )
-      if (is.null(result) || is.null(result$durations)) NA else result$durations
-    },
-    error = function(e) {
-      NA
-    }
-  )
-
-  if (!is.null(cache) && !is.null(cache_key)) {
-    assign(cache_key, time, envir = cache)
-  }
-
-  return(time)
-}
-
-# Find the closest dealer_id that is approximately time_threshold minutes away
-# Uses a travel time cache (keyed by dealer_id) so that OSRM results computed
-# for one threshold can be reused when processing smaller thresholds.
-find_closest_dealer_by_time <- function(
-  distance_dt,
-  time_threshold,
-  time_cache = NULL
-) {
-  if (nrow(distance_dt) == 0) {
-    return(NULL) # No dealerships within range
-  }
-
-  upper_bound <- nrow(distance_dt)
-  lower_bound <- 1
-  guess_row <- floor((upper_bound + lower_bound) / 2)
-
-  # Define convergence criteria
-  max_iterations <- 20
-  epsilon <- 5 # Acceptable error in minutes
-
-  iterations <- 0
-  best_guess <- guess_row
-  best_diff <- Inf
-
-  while (iterations < max_iterations && upper_bound >= lower_bound) {
-    iterations <- iterations + 1
-
-    # Get the travel time for the current guess (uses cache if available)
-    time <- get_travel_time(
-      distance_dt$lat_c[guess_row],
-      distance_dt$lng_c[guess_row],
-      distance_dt$lat_d[guess_row],
-      distance_dt$lng_d[guess_row],
-      cache = time_cache,
-      cache_key = distance_dt$dealer_id[guess_row]
-    )
-
-    # Check if time is valid (not NA/NULL)
-    if (is.na(time) || is.null(time)) {
-      # If we can't get a valid travel time, fall back to using
-      # the linear distance as an approximation
-      if (iterations == 1) {
-        # For the first iteration, just return the first dealer
-        # as a fallback
-        return(distance_dt[1, dealer_id])
-      } else {
-        # For subsequent iterations, use the best guess so far
-        return(distance_dt[1:best_guess, dealer_id])
-      }
-    }
-
-    # Update best guess if this is closer to the threshold
-    time_diff <- abs(time - time_threshold)
-    if (!is.na(time_diff) && time_diff < best_diff) {
-      best_diff <- time_diff
-      best_guess <- guess_row
-    }
-
-    # Convergence check
-    if (!is.na(time_diff) && time_diff <= epsilon) {
-      break # Close enough to threshold
-    }
-
-    # Binary search update
-    if (!is.na(time) && time < time_threshold) {
-      lower_bound <- guess_row + 1
-    } else {
-      upper_bound <- guess_row - 1
-    }
-
-    guess_row <- floor((upper_bound + lower_bound) / 2)
-  }
-
-  # Return all dealerships with equal or less distance than our best guess
-  return(distance_dt[1:best_guess, dealer_id])
-}
-
-# Check if a GEOID already has output in all threshold directories
-is_geoid_done <- function(geoid) {
-  partition <- paste0("GEOID=", geoid)
-  all(vapply(
-    time_thresholds,
-    function(time) {
-      dir.exists(
-        file.path(
-          here('data-local', paste0('dealers_in_', time, '_min')),
-          partition
-        )
-      )
-    },
-    logical(1)
-  ))
-}
-
-# Define the function to process a single tract
-process_tract <- function(i) {
-  tract <- coords_tract[i, ]
-
-  # Skip if already processed (resume support)
-  if (is_geoid_done(tract$GEOID)) {
-    return(NULL)
-  }
-
-  # Get distances to all dealerships within the largest filter
-  distance_dt <- get_distances(
-    tract,
-    coords_dealer,
-    max(distance_filters)
-  )
-
-  # Per-tract cache for OSRM travel times (keyed by dealer_id).
-  # Processing thresholds largest-first maximises cache hits since
-  # dealers queried for 90-min are often re-queried for 60 and 30-min.
-  time_cache <- new.env(hash = TRUE, parent = emptyenv())
-
-  for (j in rev(seq_along(time_thresholds))) {
-    # Find dealers within time threshold
-    nearby_dealers <- find_closest_dealer_by_time(
-      distance_dt[distance < distance_filters[j]],
-      time_thresholds[j],
-      time_cache
-    )
-
-    # Write results (always write, even if empty, so resume can detect completion)
-    data.table(
-      GEOID = tract$GEOID,
-      dealer_id = if (!is.null(nearby_dealers)) {
-        nearby_dealers
-      } else {
-        NA_character_
-      }
-    ) %>%
-      write_dataset(
-        here('data-local', paste0('dealers_in_', time_thresholds[j], '_min')),
-        partitioning = 'GEOID'
-      )
-  }
-}
-
-# Threshold settings
 time_thresholds <- c(30, 60, 90) # minutes
-distance_filters <- time_thresholds * 1.6 * 1.5
 if (!isochrone_min %in% time_thresholds) {
   stop(
     "isochrone_min (",
@@ -223,52 +28,111 @@ if (!isochrone_min %in% time_thresholds) {
   )
 }
 
-# Get coordinates for dealers and census tracts
+# No dealer farther than this in a straight line can be within the largest
+# threshold: 216 km in 90 minutes is 144 km/h as the crow flies
+max_km <- max(time_thresholds) * 1.6 * 1.5
+
 coords_dealer <- get_coords_dealer()
-coords_tract <- get_coords_tract()
+coords_tract <- as.data.table(get_coords_tract())
 
-# Parameters
-max_tracts <- nrow(coords_tract)
-max_tracts <- 10
-num_cores <- 6
+# Pairs ----
 
-tictoc::tic()
+# Every tract-dealer pair within max_km, one state of tracts at a time to
+# keep memory down. A box join finds the candidates, then the straight-line
+# distance filters them. Dealers are routed by location, since several
+# dealer IDs can share one.
+dealer_locs <- unique(coords_dealer[, .(d_lat = lat_d, d_lng = lng_d)])
+km_per_deg <- 111.32
 
-mclapply(
-  1:max_tracts,
-  function(i) {
-    tryCatch(
-      process_tract(i),
-      error = function(e) NULL
-    )
-  },
-  mc.cores = num_cores
+pairs <- rbindlist(lapply(unique(coords_tract$state), function(s) {
+  tr <- coords_tract[state == s]
+  tr[, `:=`(
+    lat_lo = lat_c - max_km / km_per_deg,
+    lat_hi = lat_c + max_km / km_per_deg,
+    lng_lo = lng_c - max_km / (km_per_deg * cos(lat_c * pi / 180)),
+    lng_hi = lng_c + max_km / (km_per_deg * cos(lat_c * pi / 180))
+  )]
+  p <- dealer_locs[
+    tr,
+    on = .(d_lat >= lat_lo, d_lat <= lat_hi, d_lng >= lng_lo, d_lng <= lng_hi),
+    .(GEOID, o_state = state, o_lat = lat_c, o_lng = lng_c,
+      d_lat = x.d_lat, d_lng = x.d_lng),
+    allow.cartesian = TRUE,
+    nomatch = NULL
+  ]
+  p[haversine_km(o_lat, o_lng, d_lat, d_lng) <= max_km]
+}))
+
+cat(
+  "Tracts:", nrow(coords_tract),
+  "| Dealer locations:", nrow(dealer_locs),
+  "| Pairs within", max_km, "km:", format(nrow(pairs), big.mark = ","), "\n"
 )
 
-tictoc::toc()
+path_pairs <- here::here('data-local', 'isochrone_pairs.parquet')
+write_parquet(pairs, path_pairs)
+# The pairs take ~20 GB in memory, which the routing server needs
+rm(pairs)
+gc()
 
-# Combine results into individual parquet files (filter out NA placeholders)
-for (time in time_thresholds) {
-  ds_dir <- here('data-local', paste0('dealers_in_', time, '_min'))
-  if (dir.exists(ds_dir)) {
-    open_dataset(ds_dir) %>%
-      filter(!is.na(dealer_id)) %>%
-      write_parquet(
-        here::here('data-local', paste0('dealers_in_', time, '_min.parquet'))
-      )
-  }
+# Route ----
+
+# Routes only the pairs not already in the shared cache
+status <- system2(
+  file.path(R.home('bin'), 'Rscript'),
+  c('--no-init-file', file.path(osrm_repo, 'route.R'), shQuote(path_pairs))
+)
+if (status != 0) {
+  stop("route.R did not finish; see its output above, then re-run")
 }
 
-# Summary: which GEOIDs are missing from output directories
-all_geoids <- coords_tract$GEOID
-missing_geoids <- all_geoids[!vapply(all_geoids, is_geoid_done, logical(1))]
-cat(sprintf(
-  "%d of %d GEOIDs processed. %d missing.\n",
-  length(all_geoids) - length(missing_geoids),
-  length(all_geoids),
-  length(missing_geoids)
-))
-if (length(missing_geoids) > 0) {
-  cat("Missing GEOIDs:\n")
-  cat(missing_geoids, sep = "\n")
+# Dealers in each isochrone ----
+
+# One state of tracts at a time, keeping only pairs within the largest
+# threshold. A pair with no road between them (NA) is in no isochrone.
+pairs_ds <- open_dataset(path_pairs)
+times <- rbindlist(lapply(unique(coords_tract$state), function(s) {
+  p <- pairs_ds %>%
+    filter(o_state == s) %>%
+    collect() %>%
+    as.data.table()
+  routes <- get_routes(p)[, .(o_key, d_key, duration_min, routed)]
+  if (any(!routes$routed)) {
+    stop(s, ": ", sum(!routes$routed), " pairs are not routed; re-run to retry them")
+  }
+  p[, `:=`(
+    o_key = make_coord_key(o_lat, o_lng),
+    d_key = make_coord_key(d_lat, d_lng)
+  )]
+  routes[p, on = .(o_key, d_key)][
+    !is.na(duration_min) & duration_min <= max(time_thresholds),
+    .(GEOID, lat_d = d_lat, lng_d = d_lng, duration_min)
+  ]
+}))
+
+# Back from locations to dealer IDs
+times <- times[
+  coords_dealer,
+  on = .(lat_d, lng_d),
+  allow.cartesian = TRUE,
+  nomatch = NULL
+][, .(GEOID, dealer_id, duration_min)]
+write_parquet(times, here::here('data-local', 'tract_dealer_times.parquet'))
+
+for (time in time_thresholds) {
+  times[duration_min <= time, .(GEOID, dealer_id)] %>%
+    write_parquet(
+      here::here('data-local', paste0('dealers_in_', time, '_min.parquet'))
+    )
+}
+
+for (time in time_thresholds) {
+  n <- times[duration_min <= time, .N, by = GEOID]
+  cat(sprintf(
+    "%d min: %d of %d tracts have a dealer; median %g dealers\n",
+    time,
+    nrow(n),
+    nrow(coords_tract),
+    median(n$N)
+  ))
 }

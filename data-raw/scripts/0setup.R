@@ -416,6 +416,8 @@ select_bev_tesla <- function(df) {
 
 make_dealer_dict <- function() {
   load_ds() %>%
+    # Drop national sellers: their one address doesn't locate their listings
+    filter(dealer_n_states == 1) %>%
     distinct(dealer_id, state, latitude, longitude) %>%
     collect()
 }
@@ -427,8 +429,15 @@ get_coords_dealer <- function() {
     as.data.table()
 }
 
+# Population-weighted tract centers, shared with other projects through
+# osrm-local so their drive times share one route cache
 get_coords_tract <- function() {
-  return(read_csv(here::here('data-raw', 'tract_centroids.csv')))
+  read_parquet(file.path(
+    path.expand(Sys.getenv('OSRM_ROOT', '~/osrm')),
+    'ref',
+    'tracts-2020.parquet'
+  )) %>%
+    select(GEOID, state, lat_c, lng_c)
 }
 
 #caculate linear distance using lat and lng

@@ -1,6 +1,9 @@
 source(here::here("data-raw", "scripts", "0setup.R"))
 
-ds <- load_ds()
+ds <- load_ds() %>%
+  # Drop national sellers: their one address puts all their listings in
+  # one state
+  filter(dealer_n_states == 1)
 
 # NEW INVENTORY ----
 

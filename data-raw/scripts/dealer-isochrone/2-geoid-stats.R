@@ -1,18 +1,20 @@
 source(here::here("data-raw", "scripts", "0setup.R"))
 
-# # Make initial count of all vehicles by dealer_id
-# # Do this only once then comment it out
-# load_ds_prices() %>%
-#   count(
-#     dealer_id,
-#     inventory_type,
-#     listing_year,
-#     price_bin,
-#     powertrain,
-#     vehicle_type,
-#     make
-#   ) %>%
-#   write_parquet(here::here("data-local", "dealer_counts.parquet"))
+# Make initial count of all vehicles by dealer_id. Recount whenever
+# listings.parquet is rebuilt; comment out to rerun the loop on the same counts
+load_ds_prices() %>%
+  # Drop national sellers: their one address doesn't locate their listings
+  filter(dealer_n_states == 1) %>%
+  count(
+    dealer_id,
+    inventory_type,
+    listing_year,
+    price_bin,
+    powertrain,
+    vehicle_type,
+    make
+  ) %>%
+  write_parquet(here::here("data-local", "dealer_counts.parquet"))
 
 # Make initial count of all vehicles by dealer_id
 dealer_counts <- read_parquet(here::here(
